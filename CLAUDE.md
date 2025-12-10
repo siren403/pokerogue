@@ -46,10 +46,12 @@ This document provides comprehensive guidance for AI assistants working on the P
 
 When working with Korean-speaking developers:
 - **AI responses**: Provide responses in Korean (한국어로 답변)
-- **Code and documentation**: Keep all code, comments, commit messages, and documentation in English
+- **Commit messages**: Write in Korean (커밋 메시지 한국어 작성)
+- **Code and comments**: Keep in English for international consistency
+- **Documentation files**: Keep in English (CLAUDE.md, README.md, etc.)
 - **Only user-facing responses**: Switch to Korean for explanations and conversations
 
-This maintains consistency with the international codebase while providing accessible communication.
+This maintains code consistency with the international codebase while providing accessible communication for Korean developers.
 
 **Example:**
 ```typescript
@@ -62,18 +64,25 @@ function applyBurn(target: Pokemon): boolean {
 }
 ```
 
+```bash
+# ✅ Commit message in Korean for Korean-speaking users
+git commit -m "[기능] 화상 상태 효과 적용 로직 추가"
+```
+
 **AI Response to Korean user:** "이 함수는 대상 포켓몬에게 화상 상태를 적용합니다. 코드는 영어로 작성하되, 설명은 한국어로 드리겠습니다."
 
-### For All Users
+### For All Users (Default)
 
 - **Code**: English only
 - **Comments**: English only (TSDoc format)
-- **Commit messages**: English only
+- **Commit messages**: English (Korean for Korean-speaking users)
 - **Documentation**: English only
 - **PR descriptions**: English only
 - **Issue discussions**: English (unless in localization context)
 
 The project uses i18next for internationalization. All user-facing text should use translation keys, not hardcoded strings.
+
+**Note**: Korean-speaking contributors may write commit messages in Korean for their personal branches, but should use English for public PRs to the main repository.
 
 ---
 
